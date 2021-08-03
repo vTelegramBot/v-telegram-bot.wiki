@@ -1,0 +1,1 @@
+Wiki of [vTelegramBot](https://github.com/vTelegramBot) © Copyright 2021 – Licensed by MIT
